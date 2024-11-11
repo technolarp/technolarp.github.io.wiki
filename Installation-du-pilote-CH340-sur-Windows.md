@@ -13,7 +13,7 @@ Pour installer le pilote CH340, il faut suivre cette procédure :
 3. Double cliquer sur le fichier SETUP.EXE qui se trouve dans le sous répertoire "drivers"
 ![technolarp_wiki_ch340_03.png](https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_03.png)  
 
-1. cliquer sur "INSTALL"
+1. cliquer sur "INSTALL"  
 ![technolarp_wiki_ch340_04.png](https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_04.png)  
 ![technolarp_wiki_ch340_05.png](https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_05.png)  
   
