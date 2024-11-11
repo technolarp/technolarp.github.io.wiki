@@ -1,8 +1,5 @@
 Sur un PC équipés du système d'exploitation Windows, il est nécessaire d'installer un pilote pour pouvoir installer le 
-
-
-
-
+  
 [Le site du fabricant](https://www.wch-ic.com/downloads/category/30.html)
 [Un lien direct de téléchargement](https://www.wch-ic.com/downloads/CH343SER_ZIP.html)
 
