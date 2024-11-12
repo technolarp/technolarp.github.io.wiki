@@ -2,17 +2,17 @@ Sur un PC équipé du système d'exploitation Windows, il est nécessaire d'inst
   
 [Le site du fabricant](https://www.wch-ic.com/downloads/category/30.html)  
 [Un site donnant des explications (en anglais)](https://sparks.gogo.co.nz/ch340.html)
-
+  
 Pour installer le pilote CH340, il faut suivre cette procédure :  
 1. Télécharger le fichier du pilote CH340 sur ce [lien direct](https://www.wch-ic.com/downloads/CH343SER_ZIP.html)  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_01.png" width="800">  
-    
+  
 2. Dézipper le fichier téléchargé
 <img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_02.png" width="800">  
   
 3. Double cliquer sur le fichier SETUP.EXE qui se trouve dans le sous répertoire "drivers"
 <img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_03.png" width="800">  
-
+  
 1. cliquer sur "INSTALL"  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_04.png">  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_05.png">  
