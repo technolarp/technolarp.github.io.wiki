@@ -5,13 +5,13 @@ Sur un PC équipé du système d'exploitation Windows, il est nécessaire d'inst
 
 Pour installer le pilote CH340, il faut suivre cette procédure :  
 1. Télécharger le fichier du pilote CH340 sur ce [lien direct](https://www.wch-ic.com/downloads/CH343SER_ZIP.html)  
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_01.png" width="500">
+<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_01.png" width="800">  
     
 2. Dézipper le fichier téléchargé
-![technolarp_wiki_ch340_02.png](https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_02.png)  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_02.png" width="800">  
   
 3. Double cliquer sur le fichier SETUP.EXE qui se trouve dans le sous répertoire "drivers"
-![technolarp_wiki_ch340_03.png](https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_03.png)  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_03.png" width="800">  
 
 1. cliquer sur "INSTALL"  
 ![technolarp_wiki_ch340_04.png](https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_04.png)  
