@@ -1,4 +1,5 @@
 _Documentation commune des paramètres réseau_
+
 Les paramètres réseau permettent à l’objet de communiquer avec son webUI via un réseau wifi. 
 
 |                         |                                                                                                                                                                                                   |
