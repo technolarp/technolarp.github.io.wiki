@@ -28,15 +28,15 @@ L'upload se fait en deux temps :
 * Le fichier firmware.bin va sur "Firmware"
 * Le fichier littlefs.bin va sur "Filesystem"
 
-Choisir la destination en cliquant sur la liste déroulante
+Choisir la destination en cliquant sur la liste déroulante  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_03.png" width="300">  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_04.png" width="300">
 
-Envoyer le fichier via le "drop file here"
+Envoyer le fichier via le "drop file here"  
 
-Appuyez sur "Write firmware"
+Appuyez sur "Write firmware"  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_05.png" width="300">  
-Attendre la fin de l'upload
+Attendre la fin de l'upload  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_06.png" width="300">  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_07.png" width="300">  
 
