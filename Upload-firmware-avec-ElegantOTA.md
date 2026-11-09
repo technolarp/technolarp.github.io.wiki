@@ -21,6 +21,7 @@ _exemple, pour la bombe : C:\AAA_ARDUINO\technolarp\panneau_01\.pio\build\d1_min
 
 # Uploader les fichiers firmware
 Une fois l'objet démarré et connecté au wifi, se rendre sur l'url de l'objet en ajoutant /update à la fin
+**!! Attention, la configuration actuelle de l'objet sera supprimée, il faudra la recréer !!**
 
 _exemple, pour la bombe :_ [text](url)http://bombe-01.local/update
 
