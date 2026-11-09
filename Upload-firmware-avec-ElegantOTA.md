@@ -11,23 +11,33 @@ Pour les générer, il faut ouvrir le repo github d'un objet dans Visual Studio 
 * un "Build" pour créer le fichier firmware.bin
 * un "Build Filesystem Image" pour créer le fichier litllefs.bin
 
-<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_01.png" width="800">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_01.png" width="300">  
 
 
 Les fichiers se trouvent dans le répertoire du projet Visual Studio Code dans .pio\build\d1_mini_pro
 _exemple, pour la bombe : C:\AAA_ARDUINO\technolarp\panneau_01\.pio\build\d1_mini_pro_
 
-<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_02.png" width="800">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_02.png" width="300">  
 
 # Uploader les fichiers firmware
 Une fois l'objet démarré et connecté au wifi, se rendre sur l'url de l'objet en ajoutant /update à la fin
 
-_exemple, pour la bombe : [text](url)http://bombe-01.local/update
+_exemple, pour la bombe :_ [text](url)http://bombe-01.local/update
 
 L'upload se fait en deux temps :
 * Le fichier firmware.bin va sur "Firmware"
 * Le fichier littlefs.bin va sur "Filesystem"
 
 Choisir la destination en cliquant sur la liste déroulante
-<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_03.png" width="800">  
-<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_04.png" width="800">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_03.png" width="300">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_04.png" width="300">
+
+Envoyer le fichier via le "drop file here"
+
+Appuyez sur "Write firmware"
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_05.png" width="300">  
+Attendre la fin de l'upload
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_06.png" width="300">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_07.png" width="300">  
+
+=> L'objet reboot ensuite
