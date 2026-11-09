@@ -17,7 +17,7 @@ Pour les générer, il faut ouvrir le repo github d'un objet dans Visual Studio 
 Les fichiers se trouvent dans le répertoire du projet Visual Studio Code dans .pio\build\d1_mini_pro  
 _exemple, pour la bombe : C:\AAA_ARDUINO\technolarp\panneau_01\.pio\build\d1_mini_pro_
 
-<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_02.png" width="300">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_02.png" width="500">  
 
 # Uploader les fichiers firmware
 Une fois l'objet démarré et connecté au wifi, se rendre sur l'url de l'objet en ajoutant /update à la fin  
