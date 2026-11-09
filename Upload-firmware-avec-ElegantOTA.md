@@ -11,13 +11,13 @@ Pour les générer, il faut ouvrir le repo github d'un objet dans Visual Studio 
 * un "Build" pour créer le fichier firmware.bin
 * un "Build Filesystem Image" pour créer le fichier litllefs.bin
 
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/vsc_build_01.png" width="800">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_01.png" width="800">  
 
 
 Les fichiers se trouvent dans le répertoire du projet Visual Studio Code dans .pio\build\d1_mini_pro
 _exemple, pour la bombe : C:\AAA_ARDUINO\technolarp\panneau_01\.pio\build\d1_mini_pro_
 
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/vsc_build_02.png" width="800">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_02.png" width="800">  
 
 # Uploader les fichiers firmware
 Une fois l'objet démarré et connecté au wifi, se rendre sur l'url de l'objet en ajoutant /update à la fin
@@ -29,5 +29,5 @@ L'upload se fait en deux temps :
 * Le fichier littlefs.bin va sur "Filesystem"
 
 Choisir la destination en cliquant sur la liste déroulante
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/vsc_build_03.png" width="800">  
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/vsc_build_04.png" width="800">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_03.png" width="800">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_04.png" width="800">  
