@@ -34,11 +34,12 @@ L'upload se fait en deux temps :
 1. Choisir la destination "Firmware" en cliquant sur la liste déroulante  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_03.png" width="300">  
 
-1. Envoyer le fichier via le "Drop a .bin file here"  
+2. Envoyer le fichier via le "Drop a .bin file here"  
 
-1. Appuyez sur "Write firmware"  
+3. Appuyez sur "Write firmware"  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_05.png" width="300">  
-1. Attendre la fin de l'upload  
+
+4. Attendre la fin de l'upload  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_06.png" width="300">  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_07.png" width="300">  
 
@@ -48,12 +49,12 @@ L'upload se fait en deux temps :
 1. Choisir la destination "Filesystem" en cliquant sur la liste déroulante  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_04.png" width="300">
 
-1. Envoyer le fichier via le "Drop a .bin file here"  
+2. Envoyer le fichier via le "Drop a .bin file here"  
 
-1. Appuyez sur "Write filestystem"  
+3. Appuyez sur "Write filestystem"  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_08.png" width="300">  
 
-1. Attendre la fin de l'upload  
+4. Attendre la fin de l'upload  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_09.png" width="300">  
 <img src="https://github.com/technolarp/technolarp.github.io/blob/main/images/vsc_build_10.png" width="300">  
 
