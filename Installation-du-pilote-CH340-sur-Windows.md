@@ -5,22 +5,22 @@ Sur un PC équipé du système d'exploitation Windows, il est nécessaire d'inst
   
 Pour installer le pilote CH340, il faut suivre cette procédure :  
 1. Télécharger le fichier du pilote CH340 sur ce [lien direct](https://www.wch-ic.com/downloads/CH343SER_ZIP.html)  
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_01.png" width="800">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1.0/images/technolarp_wiki_ch340_01.png" width="800">
   
 2. Dézipper le fichier téléchargé
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_02.png" width="800">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1.0/images/technolarp_wiki_ch340_02.png" width="800">  
   
 3. Double cliquer sur le fichier SETUP.EXE qui se trouve dans le sous répertoire "drivers"
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_03.png" width="800">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1.0/images/technolarp_wiki_ch340_03.png" width="800">  
   
 1. cliquer sur "INSTALL"  
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_04.png">  
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_05.png">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1.0/images/technolarp_wiki_ch340_04.png">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1.0/images/technolarp_wiki_ch340_05.png">  
   
 4. Connecter le kit technoLARP sur un port USB du PC avec le câble micro-usb  
   
 5. Dans le menu démarrer, chercher le "Gestionnaire de Périphériques"  
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_06.png" width="800">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1.0/images/technolarp_wiki_ch340_06.png" width="800">  
   
 6. Dans "ports COM et LPT", vérifier que la ligne "USB-SERIAL CH340 (COM--)" apparait bien. Le numéro après COM peut varier.  
-<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1/images/technolarp_wiki_ch340_07.png">  
+<img src="https://github.com/technolarp/technolarp.github.io/blob/dev_1.1.0/images/technolarp_wiki_ch340_07.png">  
